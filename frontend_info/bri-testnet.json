@@ -1,0 +1,15 @@
+[
+  {
+    "title": "Bri Chain",
+    "url": "https://briscan.io",
+    "group": "Mainnets",
+    "icon": "https://raw.githubusercontent.com/briscan/assets/master/frontend_info/logo.png"
+  },
+  {
+    "title": "Bri Chain Testnet",
+    "url": "https://testnet.briscan.io",
+    "group": "Testnets",
+    "icon": "https://raw.githubusercontent.com/briscan/assets/master/frontend_info/logo.png",
+    "isActive": "true"
+  }
+]
